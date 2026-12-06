@@ -260,3 +260,5 @@ export default function Base64ToolPage() {
     </div>
   );
 }
+
+// Copyright (c) 2026 Isuru Sameera (https://adins.lk)
